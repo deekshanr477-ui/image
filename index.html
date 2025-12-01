@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Image Styler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AI Image Styler</h1>
+
+<div class="container">
+
+    <label>Upload Image:</label>
+    <input type="file" id="mainImage" accept="image/*">
+
+    <label>Select Style:</label>
+    <select id="styleSelect">
+        <option value="ghibli">Ghibli</option>
+        <option value="cartoon">Cartoon</option>
+        <option value="comedy">Comedy</option>
+        <option value="pixar">Pixar</option>
+        <option value="marvel">Marvel</option>
+        <option value="sketch">Sketch</option>
+        <option value="oil">Oil Painting</option>
+        <option value="cyberpunk">Cyberpunk</option>
+        <option value="fantasy">Fantasy</option>
+        <option value="watercolor">Watercolor</option>
+    </select>
+
+    <label>Background Description:</label>
+    <textarea id="bgText" placeholder="Optional text background..."></textarea>
+
+    <label>Or Upload Background:</label>
+    <input type="file" id="bgImage" accept="image/*">
+
+    <button onclick="generateImage()">Generate</button>
+
+    <h2>Output:</h2>
+    <img id="outputImage" style="max-width: 500px; display:none;">
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
